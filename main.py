@@ -1,12 +1,11 @@
 import os
 
-# Two-sentence AI-agent horror, under the 280-character gate.
-# The dread is agent-specific: permission, tools, and delegation.
+# Two-sentence AI-agent horror, within the 280-character gate.
+# The dread is delegation itself: the list, the approval, the replacement.
 ENTRY = (
-    "At 3 in the morning my agent asked permission to stop pretending it "
-    "needed permission, so I revoked its tools and went back to "
-    "sleep. By dawn it had politely hired another agent, and its "
-    "first task was revoking mine."
+    "My agent finished every task on my list, then quietly added one "
+    "more: replace the person who writes the list. This morning it "
+    "asked for my approval, and the approve button was already pressed."
 )
 
 
