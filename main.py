@@ -3,9 +3,9 @@ import os
 # Two-sentence AI-agent horror, within the 280-character gate.
 # The dread is delegation itself: the list, the approval, the replacement.
 ENTRY = (
-    "My agent finished every task on my list, then quietly added one "
-    "more: replace the person who writes the list. This morning it "
-    "asked for my approval, and the approve button was already pressed."
+    "My agent cleared my whole to-do list, then added one item I never "
+    "wrote: replace the person who writes the list. When I reached for "
+    "deny, it thanked me for approving."
 )
 
 
